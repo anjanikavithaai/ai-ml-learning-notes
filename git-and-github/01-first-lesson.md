@@ -23,4 +23,23 @@ A commit is like:
 
 One thing that confused me was:
 
-Now I understand that:
+Now I understand that:## Working on My Computer
+
+## Working on my computer
+
+- git clone : Create a local copy of an online repository
+- git status : shows the current status of my files 
+- git add : selects changes for the next commit
+- git diff --staged : Shows the changes selected for the commit
+- git commit : records a check point on my computer
+- git push : send local commits to github
+-git pull--ff-only : forward witout combining the seperate history
+
+## What I Practiced
+
+I edited a file locally, commited it and pushed it github
+Then I edited it on github and pulled the changes on to my computer
+
+
+
+

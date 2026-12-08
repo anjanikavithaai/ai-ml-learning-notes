@@ -1,1 +1,3 @@
 # ai-ml-learning-notes
+updating in progress....
+I cloned this repository onto my computer and checked its status with Git.

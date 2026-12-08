@@ -1,10 +1,5 @@
-\# learning about branches
+# Learning About Branches
 
+A branch lets me work on changes separately from the main branch.
 
-
-A branch let me work on changes separately from main branch.
-
-
-
-I created this not on my practice branch.
-
+I created this note on my practice branch.
